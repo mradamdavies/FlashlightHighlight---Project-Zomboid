@@ -12,8 +12,7 @@ Built for build 42.
 ![Flashlight Highlight for Project Zomboid Build 42](https://abeontech.com/media/images/flashlight-highlight.jpg)
 
 
-[![Watch the video](https://img.youtube.com/vi/rKQp4wGHRns/hqdefault.jpg)](https://www.youtube.com/embed/rKQp4wGHRns)
-
+https://github.com/user-attachments/assets/bda8b9ec-242d-4ebb-9488-bf14289d306a
 
 
 
