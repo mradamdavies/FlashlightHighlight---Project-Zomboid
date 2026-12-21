@@ -1,0 +1,9 @@
+name=Flashlight Highlight
+id=FlashlightHighlight
+description=Highlights any light source in your inventory while it is switched on.
+poster=poster.png
+icon=icon.png
+author=mradamdavies
+modversion=1.0.2
+versionMin=42.0.0
+url=https://abeontech.com
