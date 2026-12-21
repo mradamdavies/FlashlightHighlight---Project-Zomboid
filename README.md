@@ -6,5 +6,12 @@ The flash light will be highlighted yellow in your inventory.
 
 I made it compatible with Simple Belt Flashlight! (Fix for angled flashlight), but it should work with other mods that allow light sources to be equipped to the hotbar.
 
+Built for build 42. 
+
+
+![Flashlight Highlight for Project Zomboid Build 42](https://abeontech.com/media/images/flashlight-highlight.jpg)
+
+
+
 ## Version Info
 Version 1.0.2
